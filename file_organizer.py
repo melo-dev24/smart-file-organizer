@@ -25,8 +25,7 @@ def create_folder(folder_path):
 def get_new_filename(file_path):
     """Auto rename file if duplicate exists"""
     # Split file name and extension
-    base, ext = os.path.splitext(
-        file_path)
+    base, ext = os.path.splitext(file_path)
     counter = 1
     new_file = file_path
 
